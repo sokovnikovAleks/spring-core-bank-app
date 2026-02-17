@@ -5,7 +5,6 @@ import org.springframework.stereotype.Component;
 
 import java.util.*;
 
-import static java.lang.String.valueOf;
 
 @Component
 public class OperationsConsoleListener {
@@ -28,7 +27,7 @@ public class OperationsConsoleListener {
             }
             printCommands();
             try {
-                ConsoleOperationType newOperation = ConsoleOperationType.valueOf(valueOf(scanner.nextLine().toUpperCase().trim()));
+                ConsoleOperationType newOperation = ConsoleOperationType.valueOf(scanner.nextLine().toUpperCase().trim());
                 executeCommand(newOperation);
             } catch (IllegalArgumentException e) {
                 System.err.println("Such a command does not exist");
